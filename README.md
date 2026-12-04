@@ -96,7 +96,7 @@ All processing happens in the user's browser. No file or data is sent to externa
 
 ## How to cite
 
-> Cunha, D. R. (2026). TextMapReady Words: bibliometric text mining for VOSviewer co-occurrence networks (v0.1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20708533
+> Cunha, D. R. (2026). TextMapReady Words: bibliometric text mining for VOSviewer co-occurrence networks (v0.2.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.20708533
 
 ---
 
@@ -110,4 +110,4 @@ Researcher in sustainability governance, environmental analytics and the SDGs
 
 ## Licence
 
-This project is free to use for academic and research purposes.
+Released under the MIT licence. See [LICENSE](LICENSE).
