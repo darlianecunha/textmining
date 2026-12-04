@@ -10,6 +10,8 @@ authors:
     affiliation: "Federal University of Maranhão (UFMA)"
 repository-code: "https://github.com/darlianecunha/textmining"
 url: "https://text-umber-delta.vercel.app"
+version: "0.2.0"
+date-released: "2026-11-26"
 doi: "10.5281/zenodo.20708533"
 keywords:
   - text mining
